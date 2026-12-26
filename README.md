@@ -329,7 +329,7 @@ After verifying the resources to be removed:
 terraform destroy
 ```
 This removes the Terraform-managed lab infrastructure.
-Cleanup status: Pending confirmation.
+Cleanup status: Completed successfully using Terraform destroy. All eight Terraform-managed resources were removed.
 
 📚 Key Learnings
 Through this project, I gained practical experience in:
